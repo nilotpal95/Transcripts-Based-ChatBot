@@ -1,0 +1,4 @@
+from utilities.schemas import ReportDetailsExtractorSchema
+from langchain_core.output_parsers import PydanticOutputParser
+
+report_details_extractor_output_parser = PydanticOutputParser(pydantic_object = ReportDetailsExtractorSchema)

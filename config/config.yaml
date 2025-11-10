@@ -1,0 +1,6 @@
+# Model Configurations
+model_name: gpt-4o-mini
+model_temperature: 0.2
+model_top_p: 0.5
+model_max_retries: 4
+model_random_seed: 64
